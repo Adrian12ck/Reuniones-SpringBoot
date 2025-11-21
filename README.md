@@ -29,7 +29,7 @@ Este es un proyecto simple pero funcional que gestiona reuniones y personas util
 
 ## 🛠️ Funcionalidades
 
-- **Gestión de personas**:❌ Crear, ✔ listar, ❌actualizar y ❌eliminar.
+- **Gestión de personas**: ✔ Crear, ✔ listar, ❌actualizar y ❌eliminar.
 - **Gestión de reuniones**: Asignar personas a reuniones y visualizar información de las mismas.
 - **API REST**: Datos accesibles en formato JSON.
 
