@@ -14,8 +14,8 @@ Este es un proyecto simple pero funcional que gestiona reuniones y personas util
 
 1. **Clona el repositorio**
    ```bash
-   git clone https://github.com/tuusuario/nombre-del-repo.git
-   cd nombre-del-repo
+   git clone https://github.com/Adrian12ck/Reuniones-SpringBoot.git
+   cd springboot-jwt-security-audit
    ```
 
 2. **Construye y ejecuta la aplicación**
@@ -44,7 +44,7 @@ Este es un proyecto simple pero funcional que gestiona reuniones y personas util
 ├── src
 │   ├── main
 │   │   ├── java
-│   │   │   └── com.adrian.reuniones
+│   │   │   └── com.user.reuniones
 │   │   │       ├── controller
 │   │   │       ├── model
 │   │   │       └── ...
